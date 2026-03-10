@@ -1,0 +1,79 @@
+# Generic .gitignore file
+
+# Operating System Files
+.DS_Store # macOS
+.env # Environment files
+.venv/ # Python virtual environment
+ehthumbs.db # Windows
+Thumbs.db # Windows
+Icon? # macOS
+*.stackdump # Various systems
+
+# Build Artifacts
+/build/
+/dist/
+/target/
+*.log
+*.tmp
+*.temp
+*.swp # swap files
+*.swo # swap files
+
+# IDE and Editor Files
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs (IntelliJ, PyCharm, etc.)
+.idea/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# npm and Node.js
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json # May be included depending on project standards
+/coverage/
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.app
+
+# Documentation files
+# Exclude build documentation
+/docs/build/
+
+# Miscellaneous
+# Backup files
+*~
+*.bak
+*.backup
+
+# Secret files/data (be careful with these)
+*.key
+*.pem
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Git
+# Ignore git files themselves
+.git/
+.gitignore
+.gitmodules
+.gitattributes
